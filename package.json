@@ -1,0 +1,15 @@
+{
+  "name": "cypress02",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Leonardo Bloch",
+  "license": "ISC",
+  "description": "Projeto para exercitar o Cypress",
+  "dependencies": {
+    "cypress": "^15.21.2"
+  }
+}
